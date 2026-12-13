@@ -1,6 +1,6 @@
 # DocuMint PDF Editor for Android
 
-[**Download DocuMint 0.7.1-alpha for Android**](https://github.com/melindamortimer/documint-releases/releases/download/v0.7.1-alpha/DocuMint-0.7.1-alpha-android.apk)
+[**Download DocuMint 0.7.2-alpha for Android**](https://github.com/melindamortimer/documint-releases/releases/download/v0.7.2-alpha/DocuMint-0.7.2-alpha-android.apk)
 
 [Release notes and other versions](https://github.com/melindamortimer/documint-releases/releases)
 
