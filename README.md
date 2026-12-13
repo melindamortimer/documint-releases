@@ -1,6 +1,6 @@
 # DocuMint for Android
 
-[**Download DocuMint 0.7.3-alpha for Android**](https://github.com/melindamortimer/documint-releases/releases/download/v0.7.3-alpha/DocuMint-0.7.3-alpha-android.apk)
+[**Download DocuMint 0.7.4-alpha for Android**](https://github.com/melindamortimer/documint-releases/releases/download/v0.7.4-alpha/DocuMint-0.7.4-alpha-android.apk)
 
 [Release notes and other versions](https://github.com/melindamortimer/documint-releases/releases)
 
