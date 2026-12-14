@@ -7,11 +7,11 @@ Read, annotate, sign, merge and organise PDFs on your device. Choose your platfo
 | Platform | Available here | File |
 | --- | --- | --- |
 | Android | [Download 0.7.5-alpha](https://github.com/melindamortimer/documint-releases/releases/download/v0.7.5-alpha/DocuMint-0.7.5-alpha-android.apk) · [Release notes](https://github.com/melindamortimer/documint-releases/releases/tag/v0.7.5-alpha) | APK · Android 7 or newer, ARM64 or x86-64 |
-| Windows | [Download 0.4.0](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.0/DocuMint-0.4.0-win-x64.exe) | EXE · Windows x64 |
-| Mac with Apple silicon | [Download 0.4.0](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.0/DocuMint-0.4.0-mac-arm64.dmg) | DMG · M series |
-| Intel Mac | [Download 0.4.0](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.0/DocuMint-0.4.0-mac-x64.dmg) | DMG · Intel x64 |
+| Windows | [Download 0.4.1](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/DocuMint-0.4.1-win-x64.exe) | EXE · Windows x64 |
+| Mac with Apple silicon | [Download 0.4.1](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/DocuMint-0.4.1-mac-arm64.dmg) | DMG · M series |
+| Intel Mac | [Download 0.4.1](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/DocuMint-0.4.1-mac-x64.dmg) | DMG · Intel x64 |
 
-[Desktop installation and release notes](https://github.com/melindamortimer/documint-releases/releases/tag/desktop-v0.4.0) · [Android release history](https://github.com/melindamortimer/documint-releases/releases?q=android) · [All public releases](https://github.com/melindamortimer/documint-releases/releases)
+[Desktop installation and release notes](https://github.com/melindamortimer/documint-releases/releases/tag/desktop-v0.4.1) · [Android release history](https://github.com/melindamortimer/documint-releases/releases?q=android) · [All public releases](https://github.com/melindamortimer/documint-releases/releases)
 
 Android and desktop have independent versions. Use the platform name and file ending to choose a download. GitHub’s **Source code** archives contain the files in this downloads repository. Choose an installer under **Assets** to get the app.
 
@@ -31,7 +31,7 @@ DocuMint automatically verifies in-app updates before Android asks you to confir
 
 **Windows** — Open the EXE and follow the installer prompts. Windows may show an unknown publisher warning because the installer is unsigned.
 
-**Mac** — Choose **Apple menu → About This Mac** to check your chip. Open the matching DMG and drag **DocuMint PDF Editor** into **Applications**. If macOS can’t verify the developer, see the [Mac first-launch steps and Terminal command](https://github.com/melindamortimer/documint-releases/releases/tag/desktop-v0.4.0).
+**Mac** — Choose **Apple menu → About This Mac** to check your chip. Open the matching DMG and drag **DocuMint PDF Editor** into **Applications**. Both Mac downloads include an optional **First Launch.command** helper and an offline **Start Here.txt** guide. See [Mac first-launch instructions](https://github.com/melindamortimer/documint-releases/releases/tag/desktop-v0.4.1).
 
 Choose **Settings → Check for updates** to find a newer compatible desktop release. Downloads open in your browser and you run the installer yourself. Desktop releases use `desktop-v` tags. The app only offers stable updates.
 
