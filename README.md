@@ -11,7 +11,7 @@ Read, annotate, sign, merge and organise PDFs on your device. Choose your platfo
 | Mac with Apple silicon | [Download 0.4.1](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/DocuMint-0.4.1-guide-mac-arm64.dmg) | DMG · M series |
 | Intel Mac | [Download 0.4.1](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/DocuMint-0.4.1-guide-mac-x64.dmg) | DMG · Intel x64 |
 
-[Desktop installation and release notes](https://github.com/melindamortimer/documint-releases/releases/tag/desktop-v0.4.1) · [Android release history](https://github.com/melindamortimer/documint-releases/releases?q=android) · [All public releases](https://github.com/melindamortimer/documint-releases/releases)
+[Mac first launch and Terminal command](#mac-first-launch) · [Desktop installation and release notes](https://github.com/melindamortimer/documint-releases/releases/tag/desktop-v0.4.1) · [Android release history](https://github.com/melindamortimer/documint-releases/releases?q=android) · [All public releases](https://github.com/melindamortimer/documint-releases/releases)
 
 Android and desktop have independent versions. Use the platform name and file ending to choose a download. GitHub’s **Source code** archives contain the files in this downloads repository. Choose an installer under **Assets** to get the app.
 
@@ -31,7 +31,29 @@ DocuMint automatically verifies in-app updates before Android asks you to confir
 
 **Windows** — Open the EXE and follow the installer prompts. Windows may show an unknown publisher warning because the installer is unsigned.
 
-**Mac** — Choose **Apple menu → About This Mac** to check your chip. Open the matching DMG and drag **DocuMint PDF Editor** into **Applications**. If macOS cannot verify the developer, open **Start Here.txt** in the DMG. You can skip **First Launch.command**. Already downloaded 0.4.1? [Get just the updated text guide](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/Start-Here.txt).
+### Mac first launch
+
+Choose **Apple menu → About This Mac** to check your chip. Open the matching DMG, drag **DocuMint PDF Editor** into **Applications** and open it from there.
+
+Apple has not notarised this build. If macOS cannot verify the developer and you trust this download, choose one option below. Stop if macOS warns about malware or says the app is damaged.
+
+**1. Terminal**
+
+You can skip **First Launch.command**. Open **Terminal**, paste the line below and press **Return**. This removes the download quarantine flag from the installed DocuMint app.
+
+```sh
+xattr -d com.apple.quarantine "/Applications/DocuMint PDF Editor.app"
+```
+
+Open **DocuMint PDF Editor** from Applications again.
+
+**2. Alternative — Open Anyway**
+
+Go to **System Settings → Privacy & Security**, click **Open Anyway** beside DocuMint and confirm when prompted. See [Apple’s instructions](https://support.apple.com/en-us/102445).
+
+These instructions are also in [Start Here.txt](https://github.com/melindamortimer/documint-releases/releases/download/desktop-v0.4.1/Start-Here.txt) for offline use.
+
+### Desktop updates
 
 Choose **Settings → Check for updates** to find a newer compatible desktop release. Downloads open in your browser and you run the installer yourself. Desktop releases use `desktop-v` tags. The app only offers stable updates.
 
